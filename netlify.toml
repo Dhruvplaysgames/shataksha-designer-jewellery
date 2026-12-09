@@ -1,0 +1,7 @@
+[build]
+  publish = "my _website"
+
+[[redirects]]
+  from = "/"
+  to = "/shataksha_designer_jewellery.html"
+  status = 200
