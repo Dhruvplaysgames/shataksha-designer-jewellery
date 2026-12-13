@@ -12,6 +12,8 @@
 /* Catalogue controls and navigation */
 [hidden]{display:none!important}
 .catalog-tools{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:18px 0}.search-field{display:grid;gap:5px;flex:1 1 240px}.search-field label{font-weight:700;color:var(--wine)}.search-field input{width:100%;padding:12px;border:1px solid #c9b7bc;border-radius:9px;font:inherit;background:white;color:var(--ink)}.filters{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 15px}.filters button{background:white;border:1px solid #c9b7bc;color:var(--wine);padding:9px 12px;border-radius:22px;font:inherit;cursor:pointer}.filters button[aria-pressed="true"]{background:var(--wine);color:white}.result-count{color:var(--muted);font-size:14px;margin:0 0 15px}.no-results{padding:22px;background:white;border:1px solid var(--line);border-radius:10px}.product-card[hidden]{display:none!important}.availability{font-size:13px;color:var(--wine);margin:0 0 12px}.floating-actions{position:fixed;right:14px;bottom:16px;z-index:50;display:flex;flex-direction:column;gap:8px}.floating-actions a,.floating-actions button{font:700 13px Arial,sans-serif;border:0;border-radius:22px;padding:11px 14px;background:var(--wine);color:white;text-decoration:none;box-shadow:0 3px 12px #0003;cursor:pointer}.floating-actions a{background:#176a43}.social-link{display:inline-block;padding:9px 14px;border:1px solid #f0d99e;border-radius:20px;margin-top:8px}.faq{margin:24px 0;padding:20px;background:white;border:1px solid var(--line);border-radius:14px}.faq h2{font-family:Georgia,serif;color:var(--wine)}.faq details{padding:12px 0;border-top:1px solid var(--line)}.faq summary{font-weight:700;cursor:pointer}.faq p{margin:8px 0}.catalog-tools :focus-visible,.filters button:focus-visible,.floating-actions :focus-visible,.faq summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}@media(max-width:600px){.floating-actions{right:8px;bottom:8px}.floating-actions a,.floating-actions button{padding:10px 12px}}
+  
+.floating-actions a.floating-instagram{background:#a52c70;color:#fff}
   </style>
  </head>
  <body>
@@ -1640,7 +1642,7 @@
       Message us on WhatsApp to enquire
      </a>
     </p>
-
+    <!-- Replace shataksha_designer_jewellery with your real Instagram username, then remove the hidden attribute below. -->
     <a class="social-link" href="https://www.instagram.com/shataksha_designer_jewellery/" id="instagram-link" rel="noopener" target="_blank">
      Follow us on Instagram
     </a>
@@ -1680,6 +1682,9 @@ document.getElementById('back-to-top').addEventListener('click',()=>window.scrol
 updateCatalogue();
   </script>
   <nav aria-label="Quick actions" class="floating-actions">
+   <a aria-label="Visit Shataksha Designer Jewellery on Instagram" class="floating-instagram" href="https://www.instagram.com/shataksha_designer_jewellery/" rel="noopener" target="_blank">
+    Instagram
+   </a>
    <a aria-label="Contact Shataksha on WhatsApp" href="https://wa.me/918019000124" rel="noopener" target="_blank">
     WhatsApp
    </a>
