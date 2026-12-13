@@ -8,6 +8,10 @@
   <link href="https://shataksha-designer-jewellery.netlify.app/" rel="canonical"/>
   <style>
    :root{--wine:#64263c;--wine2:#8d4358;--gold:#c6a15b;--cream:#fffaf2;--ink:#292329;--muted:#746b70;--line:#eadfda}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.5}header{background:linear-gradient(135deg,#4d1c30,#7c344d);color:white;padding:28px 18px 32px;text-align:center;border-bottom:5px solid var(--gold)}.brand-mark{font-size:30px;color:#f0d99e}.eyebrow{text-transform:uppercase;letter-spacing:3px;font-size:11px;color:#f0d99e}h1{font-family:Georgia,serif;font-size:clamp(32px,6vw,52px);font-weight:normal;margin:7px 0}header p{margin:7px auto;max-width:650px;color:#f8eaf0}.top-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:18px}.top-actions a{padding:10px 16px;border-radius:24px;text-decoration:none;font-weight:bold;font-size:14px;background:#f0d99e;color:#482033}.top-actions a.secondary{background:transparent;color:white;border:1px solid #d7b86f}.wrap{max-width:1200px;margin:auto;padding:24px 16px}.intro{text-align:center;margin:4px auto 25px;max-width:720px}.intro h2,.section-title{font-family:Georgia,serif;font-size:30px;font-weight:normal;color:var(--wine);margin:0 0 8px}.intro p{color:var(--muted);margin:0}.deposit-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:22px 0 20px}.deposit{background:white;border:1px solid var(--line);border-radius:14px;padding:18px 10px;text-align:center;box-shadow:0 4px 14px #4b243009}.deposit .size{color:var(--muted);font-size:13px}.deposit strong{display:block;color:var(--wine);font-family:Georgia,serif;font-size:clamp(18px,2.4vw,25px);margin-top:3px}.note{width:100%;font-size:15px;line-height:1.6;background:#f4ead8;border-left:4px solid var(--gold);padding:12px 14px;border-radius:6px;color:#5b4b3b;margin:0 0 14px}.catalog-head{margin:26px 0 16px}.catalog-head p{color:var(--muted);margin:3px 0}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.product-card{display:flex;flex-direction:column;background:white;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 5px 18px #4b24300b;min-width:0}.photo-slot{aspect-ratio:4/3;background:#fbf7f0;position:relative;display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--line);overflow:hidden}.photo-slot img{width:100%;height:100%;object-fit:contain}.placeholder{display:none;align-items:center;justify-content:center;flex-direction:column;gap:5px;color:#7b6870;text-align:center;padding:12px}.placeholder small{font-size:12px}.video-slot{width:100%;aspect-ratio:4/3;min-width:0;overflow:hidden;background:#fbf7f0;display:grid;place-items:center}.video-slot video{display:block;width:100%;height:100%;min-width:0;max-width:100%;max-height:100%;object-fit:contain}.product-info{padding:14px;display:flex;flex-direction:column;flex:1}.product-name{font-family:Georgia,serif;color:var(--wine);font-size:18px;font-weight:normal;margin:4px 0 8px}.item-number{color:var(--muted);font-size:12px;margin:0}.rental-price{color:var(--muted);font-size:14px;margin:0 0 12px}.enquire{width:100%;margin-top:auto;border:0;background:var(--wine);color:white;border-radius:8px;padding:12px;cursor:pointer;font-weight:bold;font-size:14px}.enquire:hover{background:var(--wine2)}.enquire:focus-visible,.top-actions a:focus-visible,.contact a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}.howto{margin:28px 0;background:white;border:1px solid var(--line);border-radius:12px;padding:18px}.howto h2{font-family:Georgia,serif;color:var(--wine);margin:0 0 10px}.howto li{margin:8px 0}.contact{margin:34px 0 10px;background:#4d1c30;color:white;padding:26px;border-radius:16px;text-align:center}.contact h2{font-family:Georgia,serif;font-weight:normal;font-size:28px;margin:0 0 8px}.contact a{color:#f0d99e}.contact p{margin:7px}.footer{text-align:center;color:var(--muted);font-size:12px;padding:10px 15px 28px}@media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.deposit-grid{grid-template-columns:1fr}.deposit{padding:14px}.grid{grid-template-columns:1fr}.wrap{padding:18px 12px}.product-info{padding:16px}.photo-slot{aspect-ratio:4/3}}
+  
+/* Catalogue controls and navigation */
+[hidden]{display:none!important}
+.catalog-tools{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:18px 0}.search-field{display:grid;gap:5px;flex:1 1 240px}.search-field label{font-weight:700;color:var(--wine)}.search-field input{width:100%;padding:12px;border:1px solid #c9b7bc;border-radius:9px;font:inherit;background:white;color:var(--ink)}.filters{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 15px}.filters button{background:white;border:1px solid #c9b7bc;color:var(--wine);padding:9px 12px;border-radius:22px;font:inherit;cursor:pointer}.filters button[aria-pressed="true"]{background:var(--wine);color:white}.result-count{color:var(--muted);font-size:14px;margin:0 0 15px}.no-results{padding:22px;background:white;border:1px solid var(--line);border-radius:10px}.product-card[hidden]{display:none!important}.availability{font-size:13px;color:var(--wine);margin:0 0 12px}.floating-actions{position:fixed;right:14px;bottom:16px;z-index:50;display:flex;flex-direction:column;gap:8px}.floating-actions a,.floating-actions button{font:700 13px Arial,sans-serif;border:0;border-radius:22px;padding:11px 14px;background:var(--wine);color:white;text-decoration:none;box-shadow:0 3px 12px #0003;cursor:pointer}.floating-actions a{background:#176a43}.social-link{display:inline-block;padding:9px 14px;border:1px solid #f0d99e;border-radius:20px;margin-top:8px}.faq{margin:24px 0;padding:20px;background:white;border:1px solid var(--line);border-radius:14px}.faq h2{font-family:Georgia,serif;color:var(--wine)}.faq details{padding:12px 0;border-top:1px solid var(--line)}.faq summary{font-weight:700;cursor:pointer}.faq p{margin:8px 0}.catalog-tools :focus-visible,.filters button:focus-visible,.floating-actions :focus-visible,.faq summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}@media(max-width:600px){.floating-actions{right:8px;bottom:8px}.floating-actions a,.floating-actions button{padding:10px 12px}}
   </style>
  </head>
  <body>
@@ -142,8 +146,39 @@
       Discover Your Perfect Jewellery for Every Occasion
      </p>
     </div>
+    <p class="no-results" hidden="" id="no-results">
+     No jewellery matches your search. Try another name or category.
+    </p>
+    <p aria-live="polite" class="result-count" id="result-count">
+     Showing 47 jewellery items
+    </p>
+    <div aria-label="Filter jewellery category" class="filters" role="group">
+     <button aria-pressed="true" data-filter="all" type="button">
+      All Jewellery
+     </button>
+     <button aria-pressed="false" data-filter="necklaces" type="button">
+      Necklaces
+     </button>
+     <button aria-pressed="false" data-filter="earrings" type="button">
+      Earrings
+     </button>
+     <button aria-pressed="false" data-filter="bridal" type="button">
+      Bridal Sets
+     </button>
+     <button aria-pressed="false" data-filter="hipchains" type="button">
+      Hip Chains
+     </button>
+    </div>
+    <div class="catalog-tools">
+     <div class="search-field">
+      <label for="jewellery-search">
+       Search jewellery
+      </label>
+      <input autocomplete="off" id="jewellery-search" placeholder="Try Kundan, Jhumka, Necklace..." type="search"/>
+     </div>
+    </div>
     <div class="grid">
-     <article class="product-card" data-item="01">
+     <article class="product-card" data-categories="necklaces earrings" data-item="01">
       <div class="photo-slot">
        <img alt="Classic Three-Layered Black Bead Chandra Hara Necklace with Earrings available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/1000512897.jpg"/>
        <div class="placeholder">
@@ -165,12 +200,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="01" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="02">
+     <article class="product-card" data-categories="necklaces earrings" data-item="02">
       <div class="photo-slot">
        <img alt="Vibrant Multi-Stone Short Necklace with Earrings available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/1000512898.jpg"/>
        <div class="placeholder">
@@ -192,12 +230,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="02" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="03">
+     <article class="product-card" data-categories="necklaces" data-item="03">
       <div class="photo-slot">
        <img alt="Classic Three-Layered Black Bead Chandra Hara Necklace available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/1000512899.jpg"/>
        <div class="placeholder">
@@ -219,12 +260,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="03" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="04">
+     <article class="product-card" data-categories="necklaces earrings" data-item="04">
       <div class="photo-slot">
        <img alt="Delicate Ruby Floral Neck Chain with Earrings available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/1000512900.jpg"/>
        <div class="placeholder">
@@ -246,12 +290,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="04" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="05">
+     <article class="product-card" data-categories="earrings" data-item="05">
       <div class="photo-slot">
        <img alt="Royal Antique Ruby and Emerald Peacock Ear Cuffs available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/1000512901.jpg"/>
        <div class="placeholder">
@@ -273,12 +320,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="05" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="06">
+     <article class="product-card" data-categories="earrings" data-item="06">
       <div class="photo-slot">
        <img alt="2-in-1 Royal Chandbali with Detachable Jhumka available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/1000512902.jpg"/>
        <div class="placeholder">
@@ -300,12 +350,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="06" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="07">
+     <article class="product-card" data-categories="earrings" data-item="07">
       <div class="photo-slot">
        <img alt="Royal Multi-Tiered Pearl Jhumkas available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/1000512904.jpg"/>
        <div class="placeholder">
@@ -327,12 +380,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="07" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="08">
+     <article class="product-card" data-categories="necklaces" data-item="08">
       <div class="photo-slot">
        <img alt="Premium Five-Layered Pearl and Kundan Panel Necklace available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/1000512905.jpg"/>
        <div class="placeholder">
@@ -354,12 +410,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="08" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="09">
+     <article class="product-card" data-categories="necklaces earrings" data-item="09">
       <div class="photo-slot">
        <img alt="Elegant Multi-Strand Pearl Rani Haar with Jhumkas available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/1000512906.jpg"/>
        <div class="placeholder">
@@ -381,12 +440,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="09" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="10">
+     <article class="product-card" data-categories="necklaces" data-item="10">
       <div class="photo-slot">
        <img alt="Elegant Multi-Strand Pearl Rani Haar available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/1000512907.jpg"/>
        <div class="placeholder">
@@ -408,12 +470,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="10" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="11">
+     <article class="product-card" data-categories="necklaces earrings" data-item="11">
       <div class="photo-slot">
        <img alt="Antique Bronze Tribal Amulet Necklace with Earrings available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/1000512908.jpg"/>
        <div class="placeholder">
@@ -435,12 +500,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="11" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="12">
+     <article class="product-card" data-categories="necklaces earrings" data-item="12">
       <div class="photo-slot">
        <img alt="Multi-Strand Pearl Haar with Earrings available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/1000512909.jpg"/>
        <div class="placeholder">
@@ -462,12 +530,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="12" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="13">
+     <article class="product-card" data-categories="necklaces earrings" data-item="13">
       <div class="photo-slot">
        <img alt="Vintage Maroon Bead Haar with Earrings available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/1000512910.jpg"/>
        <div class="placeholder">
@@ -489,12 +560,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="13" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="14">
+     <article class="product-card" data-categories="necklaces earrings" data-item="14">
       <div class="photo-slot">
        <img alt="Divine Antique Temple Necklace with Earrings available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/1000512911.jpg"/>
        <div class="placeholder">
@@ -516,12 +590,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="14" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="15">
+     <article class="product-card" data-categories="necklaces earrings" data-item="15">
       <div class="photo-slot">
        <img alt="Delicate Antique Gold and Seed Pearl Droplet Necklace with Earrings available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/1000512912.jpg"/>
        <div class="placeholder">
@@ -543,12 +620,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="15" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="16">
+     <article class="product-card" data-categories="necklaces" data-item="16">
       <div class="photo-slot">
        <img alt="Vibrant Coral and Turquoise Fusion Choker Necklace available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/1000512913.jpg"/>
        <div class="placeholder">
@@ -570,12 +650,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="16" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="17">
+     <article class="product-card" data-categories="necklaces" data-item="17">
       <div class="photo-slot">
        <img alt="Elegant Gold Mesh and Emerald Stone Choker Necklace available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/1000512914.jpg"/>
        <div class="placeholder">
@@ -597,12 +680,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="17" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="18">
+     <article class="product-card" data-categories="necklaces" data-item="18">
       <div class="photo-slot">
        <img alt="Traditional Two-Layered Gold Mango Mala Necklace available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/1000512915.jpg"/>
        <div class="placeholder">
@@ -624,12 +710,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="18" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="19">
+     <article class="product-card" data-categories="earrings" data-item="19">
       <div class="photo-slot">
        <img alt="Royal Gold Pearl Cluster Chandbali Earrings available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/1000512916.jpg"/>
        <div class="placeholder">
@@ -651,12 +740,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="19" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="20">
+     <article class="product-card" data-categories="necklaces earrings" data-item="20">
       <div class="photo-slot">
        <img alt="Contemporary Gold Filigree and AD Stone Collar Necklace with Earrings available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/1000512917.jpg"/>
        <div class="placeholder">
@@ -678,12 +770,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="20" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="21">
+     <article class="product-card" data-categories="necklaces" data-item="21">
       <div class="photo-slot">
        <img alt="Divine Antique Gold Lakshmi Temple Necklace available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/1000512918.jpg"/>
        <div class="placeholder">
@@ -705,12 +800,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="21" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="22">
+     <article class="product-card" data-categories="necklaces earrings" data-item="22">
       <div class="photo-slot">
        <img alt="Exquisite Antique Gold Guttapusalu Necklace with Earrings available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/1000512919.jpg"/>
        <div class="placeholder">
@@ -732,12 +830,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="22" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="23">
+     <article class="product-card" data-categories="necklaces earrings bridal" data-item="23">
       <div class="photo-slot">
        <img alt="Premium Multi-Piece Kundan and Emerald Bridal Necklace with Earrings available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/1000512920.jpg"/>
        <div class="placeholder">
@@ -759,12 +860,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="23" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="24">
+     <article class="product-card" data-categories="earrings" data-item="24">
       <div class="photo-slot">
        <img alt="Grand Gold Chandbali Set available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/1000512921.jpg"/>
        <div class="placeholder">
@@ -786,12 +890,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="24" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="25">
+     <article class="product-card" data-categories="necklaces earrings bridal" data-item="25">
       <div class="photo-slot">
        <img alt="Grand Antique Gold Lakshmi Kasu Mala Bridal Necklace with Earrings available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/1000512922.jpg"/>
        <div class="placeholder">
@@ -813,12 +920,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="25" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="26">
+     <article class="product-card" data-categories="earrings" data-item="26">
       <div class="photo-slot">
        <img alt="Modern Three-Layered Pearl and Blue Jhumka Set available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/1000512923.jpg"/>
        <div class="placeholder">
@@ -840,12 +950,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="26" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="27">
+     <article class="product-card" data-categories="bridal" data-item="27">
       <div class="photo-slot">
        <img alt="Luxury Pastel Multi-Strand Bridal and Maang Tikka Combo Set available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/1000512924.jpg"/>
        <div class="placeholder">
@@ -867,12 +980,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="27" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="28">
+     <article class="product-card" data-categories="necklaces earrings" data-item="28">
       <div class="photo-slot">
        <img alt="Heritage Antique Gold Peacock and Maroon Bead Necklace with Earrings available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/1000512925.jpg"/>
        <div class="placeholder">
@@ -894,12 +1010,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="28" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="29">
+     <article class="product-card" data-categories="necklaces earrings" data-item="29">
       <div class="photo-slot">
        <img alt="Royal Gold Ruby and Pearl Fringe Necklace with Earrings available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/1000512926.jpg"/>
        <div class="placeholder">
@@ -921,12 +1040,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="29" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="30">
+     <article class="product-card" data-categories="earrings" data-item="30">
       <div class="photo-slot">
        <img alt="Heritage Gold Temple Filigree Chandbali Earrings available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/1000512927.jpg"/>
        <div class="placeholder">
@@ -948,12 +1070,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="30" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="31">
+     <article class="product-card" data-categories="necklaces earrings" data-item="31">
       <div class="photo-slot">
        <img alt="Royal Antique Gold Lakshmi Kasu Mala Long Necklace with Earrings available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/1000512928.jpg"/>
        <div class="placeholder">
@@ -975,12 +1100,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="31" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="32">
+     <article class="product-card" data-categories="necklaces earrings" data-item="32">
       <div class="photo-slot">
        <img alt="Elegant Multi-Strand Gold Bead and Ruby Long Necklace with Earrings available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/1000512930.jpg"/>
        <div class="placeholder">
@@ -1002,12 +1130,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="32" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="33">
+     <article class="product-card" data-categories="necklaces earrings" data-item="33">
       <div class="photo-slot">
        <img alt="Traditional Antique Gold Mango Mala Long Necklace with Earrings available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/1000512931.jpg"/>
        <div class="placeholder">
@@ -1029,12 +1160,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="33" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="34">
+     <article class="product-card" data-categories="necklaces earrings" data-item="34">
       <div class="photo-slot">
        <img alt="Royal Gold White Stone and Pastel Necklace with Earrings available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/1000512932.jpg"/>
        <div class="placeholder">
@@ -1056,12 +1190,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="34" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="35">
+     <article class="product-card" data-categories="necklaces earrings" data-item="35">
       <div class="photo-slot">
        <img alt="Premium Pure Silver Gold-Polished Wave Necklace with Earrings available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/1000512933.jpg"/>
        <div class="placeholder">
@@ -1083,12 +1220,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="35" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="36">
+     <article class="product-card" data-categories="hipchains" data-item="36">
       <div class="photo-slot">
        <img alt="Traditional Antique Gold Lakshmi Temple Hip Chain available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/67676767.jpg"/>
        <div class="placeholder">
@@ -1110,12 +1250,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="36" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="37">
+     <article class="product-card" data-categories="bridal" data-item="37">
       <div class="photo-slot">
        <img alt="Royal Antique Gold Lakshmi Temple Bridal Combo Set available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/6767676767.jpg"/>
        <div class="placeholder">
@@ -1137,12 +1280,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="37" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="38">
+     <article class="product-card" data-categories="bridal" data-item="38">
       <div class="photo-slot">
        <img alt="Royal Silver-Finish American Diamond and Ruby Bridal Grand Combo Set available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/7676.jpg"/>
        <div class="placeholder">
@@ -1164,12 +1310,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="38" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="39">
+     <article class="product-card" data-categories="necklaces earrings" data-item="39">
       <div class="video-slot">
        <video aria-label="Video of Grand Antique Gaja Lakshmi Long Haram with Earrings" controls="" playsinline="" preload="metadata">
         <source src="images/767676.mp4" type="video/mp4"/>
@@ -1181,17 +1330,20 @@
         Jewellery Item 39
        </p>
        <h3 class="product-name">
-     Royal Antique Gold Lakshmi Temple Bridal Combo Set
+        Grand Antique Gaja Lakshmi Long Haram with Earrings
        </h3>
        <p class="rental-price">
         Rental Price: Please enquire
+       </p>
+       <p class="availability">
+        Availability: Please enquire
        </p>
        <button class="enquire" data-item="39" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="40">
+     <article class="product-card" data-categories="bridal" data-item="40">
       <div class="video-slot">
        <video aria-label="Video of Royal Silver-Finish American Diamond and Ruby Bridal Grand Combo Set" controls="" playsinline="" preload="metadata">
         <source src="images/76767676.mp4" type="video/mp4"/>
@@ -1208,12 +1360,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="40" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="41">
+     <article class="product-card" data-categories="" data-item="41">
       <div class="photo-slot">
        <img alt="Royal Antique Pure Silver Gold-Polished Temple Kangan available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/1.jpg"/>
        <div class="placeholder">
@@ -1235,12 +1390,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="41" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="42">
+     <article class="product-card" data-categories="necklaces earrings" data-item="42">
       <div class="photo-slot">
        <img alt="Classic Gold Peacock and Mango Motif Necklace with Earrings available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/12.jpg"/>
        <div class="placeholder">
@@ -1262,12 +1420,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="42" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="43">
+     <article class="product-card" data-categories="necklaces" data-item="43">
       <div class="photo-slot">
        <img alt="Premium Antique Gold Peacock Medallion Necklace available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/123.jpg"/>
        <div class="placeholder">
@@ -1289,12 +1450,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="43" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="44">
+     <article class="product-card" data-categories="necklaces earrings" data-item="44">
       <div class="photo-slot">
        <img alt="Sleek Silver-Finish Contemporary Droplet Necklace with Earrings available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/1234.jpg"/>
        <div class="placeholder">
@@ -1316,12 +1480,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="44" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="45">
+     <article class="product-card" data-categories="necklaces earrings" data-item="45">
       <div class="photo-slot">
        <img alt="Grand Antique Gold Chandbali Long Haram with Earrings available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/123456.jpg"/>
        <div class="placeholder">
@@ -1343,12 +1510,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="45" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="46">
+     <article class="product-card" data-categories="necklaces earrings" data-item="46">
       <div class="photo-slot">
        <img alt="Regal Silver-Finish American Diamond Necklace with Earrings available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/1234567.jpg"/>
        <div class="placeholder">
@@ -1370,12 +1540,15 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="46" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
-     <article class="product-card" data-item="47">
+     <article class="product-card" data-categories="hipchains" data-item="47">
       <div class="photo-slot">
        <img alt="Elegant Gold AD and Ruby Floral Hip Chain available for rent at Shataksha Designer Jewellery" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="images/12345.jpg"/>
        <div class="placeholder">
@@ -1397,12 +1570,52 @@
        <p class="rental-price">
         Rental Price: Please enquire
        </p>
+       <p class="availability">
+        Availability: Please enquire
+       </p>
        <button class="enquire" data-item="47" type="button">
         Enquire on WhatsApp
        </button>
       </div>
      </article>
     </div>
+   </section>
+   <section aria-labelledby="faq-title" class="faq">
+    <h2 id="faq-title">
+     Frequently Asked Questions
+    </h2>
+    <details>
+     <summary>
+      Is the security deposit refundable?
+     </summary>
+     <p>
+      Deposits are described as refundable, subject to the rental and return conditions agreed before booking.
+     </p>
+    </details>
+    <details>
+     <summary>
+      How can I book jewellery?
+     </summary>
+     <p>
+      Select a jewellery item and enquire on WhatsApp to confirm availability, rental price, deposit and dates.
+     </p>
+    </details>
+    <details>
+     <summary>
+      Do you deliver jewellery?
+     </summary>
+     <p>
+      Personal delivery is available within 5 km of our Ananth Nagar location. Beyond 5 km, pickup or courier delivery may be arranged, with additional delivery or courier charges applying.
+     </p>
+    </details>
+    <details>
+     <summary>
+      How do I return jewellery?
+     </summary>
+     <p>
+      Please confirm the return date, method and conditions directly before booking.
+     </p>
+    </details>
    </section>
    <section class="contact">
     <h2>
@@ -1427,6 +1640,10 @@
       Message us on WhatsApp to enquire
      </a>
     </p>
+
+    <a class="social-link" href="https://www.instagram.com/shataksha_designer_jewellery/" id="instagram-link" rel="noopener" target="_blank">
+     Follow us on Instagram
+    </a>
    </section>
   </main>
   <div class="footer">
@@ -1434,6 +1651,41 @@
   </div>
   <script>
    document.querySelectorAll('.enquire').forEach(button => {button.addEventListener('click', () => {const card=button.closest('.product-card');if(!card)return;const item=card.dataset.item;const name=card.querySelector('.product-name')?.textContent.trim()||`Jewellery Item ${item}`;const message=`Hello! I am interested in renting ${name} (Item ${item}). Could you please confirm availability, rental price and security deposit? Thank you!`;window.open('https://wa.me/918019000124?text='+encodeURIComponent(message),'_blank','noopener');});});
+  
+// Search and category filters; products may belong to multiple categories.
+const searchInput=document.getElementById('jewellery-search');
+const filterButtons=[...document.querySelectorAll('[data-filter]')];
+const cards=[...document.querySelectorAll('.product-card')];
+const resultCount=document.getElementById('result-count');
+const noResults=document.getElementById('no-results');
+let activeFilter='all';
+function updateCatalogue(){
+ const term=searchInput.value.trim().toLocaleLowerCase();let visible=0;
+ cards.forEach(card=>{
+  const title=card.querySelector('.product-name')?.textContent.toLocaleLowerCase()||'';
+  const categoryMatch=activeFilter==='all'||(card.dataset.categories||'').split(' ').includes(activeFilter);
+  const show=categoryMatch&&title.includes(term);
+  card.hidden=!show;if(show)visible++;
+ });
+ resultCount.textContent=`Showing ${visible} of ${cards.length} jewellery items`;
+ noResults.hidden=visible!==0;
+}
+searchInput.addEventListener('input',updateCatalogue);
+filterButtons.forEach(button=>button.addEventListener('click',()=>{
+ activeFilter=button.dataset.filter;
+ filterButtons.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+ updateCatalogue();
+}));
+document.getElementById('back-to-top').addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+updateCatalogue();
   </script>
+  <nav aria-label="Quick actions" class="floating-actions">
+   <a aria-label="Contact Shataksha on WhatsApp" href="https://wa.me/918019000124" rel="noopener" target="_blank">
+    WhatsApp
+   </a>
+   <button aria-label="Back to top" id="back-to-top" type="button">
+    ↑ Top
+   </button>
+  </nav>
  </body>
 </html>
