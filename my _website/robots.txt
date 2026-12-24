@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shatakshadesigner-jewellery.netlify.app/sitemap.xml
